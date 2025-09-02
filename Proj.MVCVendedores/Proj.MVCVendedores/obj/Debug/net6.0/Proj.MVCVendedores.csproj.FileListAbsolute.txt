@@ -1,0 +1,15 @@
+C:\Users\aluno\source\repos\Proj.MVCVendedores\Proj.MVCVendedores\bin\Debug\net6.0\Proj.MVCVendedores.exe
+C:\Users\aluno\source\repos\Proj.MVCVendedores\Proj.MVCVendedores\bin\Debug\net6.0\Proj.MVCVendedores.deps.json
+C:\Users\aluno\source\repos\Proj.MVCVendedores\Proj.MVCVendedores\bin\Debug\net6.0\Proj.MVCVendedores.runtimeconfig.json
+C:\Users\aluno\source\repos\Proj.MVCVendedores\Proj.MVCVendedores\bin\Debug\net6.0\Proj.MVCVendedores.dll
+C:\Users\aluno\source\repos\Proj.MVCVendedores\Proj.MVCVendedores\bin\Debug\net6.0\Proj.MVCVendedores.pdb
+C:\Users\aluno\source\repos\Proj.MVCVendedores\Proj.MVCVendedores\obj\Debug\net6.0\Proj.MVCVendedores.csproj.AssemblyReference.cache
+C:\Users\aluno\source\repos\Proj.MVCVendedores\Proj.MVCVendedores\obj\Debug\net6.0\Proj.MVCVendedores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aluno\source\repos\Proj.MVCVendedores\Proj.MVCVendedores\obj\Debug\net6.0\Proj.MVCVendedores.AssemblyInfoInputs.cache
+C:\Users\aluno\source\repos\Proj.MVCVendedores\Proj.MVCVendedores\obj\Debug\net6.0\Proj.MVCVendedores.AssemblyInfo.cs
+C:\Users\aluno\source\repos\Proj.MVCVendedores\Proj.MVCVendedores\obj\Debug\net6.0\Proj.MVCVendedores.csproj.CoreCompileInputs.cache
+C:\Users\aluno\source\repos\Proj.MVCVendedores\Proj.MVCVendedores\obj\Debug\net6.0\Proj.MVCVendedores.dll
+C:\Users\aluno\source\repos\Proj.MVCVendedores\Proj.MVCVendedores\obj\Debug\net6.0\refint\Proj.MVCVendedores.dll
+C:\Users\aluno\source\repos\Proj.MVCVendedores\Proj.MVCVendedores\obj\Debug\net6.0\Proj.MVCVendedores.pdb
+C:\Users\aluno\source\repos\Proj.MVCVendedores\Proj.MVCVendedores\obj\Debug\net6.0\Proj.MVCVendedores.genruntimeconfig.cache
+C:\Users\aluno\source\repos\Proj.MVCVendedores\Proj.MVCVendedores\obj\Debug\net6.0\ref\Proj.MVCVendedores.dll
